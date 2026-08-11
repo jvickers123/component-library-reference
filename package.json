@@ -1,0 +1,16 @@
+{
+  "name": "quick-component-library",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "govuk-frontend": "^6.4.0",
+    "sass": "^1.102.0"
+  }
+}
